@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Old local files from the previous news classifier project.
+News_Category_Dataset_v3.json
+cleaned_news.csv
+
+# Regenerated automatically by app.py or preprocess.py.
+data/energy_consumption_sample.csv
